@@ -1,0 +1,25 @@
+# BattleGrid AI - Unbeatable Tic-Tac-Toe
+
+## Description
+
+BattleGrid AI is a Tic-Tac-Toe game powered by the Minimax Algorithm.
+
+The AI evaluates all possible game states and always selects the optimal move, making it impossible to defeat.
+
+## Features
+
+- Interactive Streamlit UI
+- Unbeatable AI opponent
+- Minimax decision-making
+- Restart game functionality
+- Win/Draw detection
+
+## Technologies Used
+
+- Python
+- Streamlit
+- Minimax Algorithm
+
+## Run
+
+streamlit run app.py
